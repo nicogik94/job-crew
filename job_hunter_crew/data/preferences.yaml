@@ -1,0 +1,17 @@
+# Your job search preferences
+role: "Senior Software Engineer"
+industry: "AI, Data, Consulting, Strategy"
+location: "Remote or Mexico City, Mexico"
+skills:
+  - Python
+  - JavaScript
+  - React
+  - AWS
+  - System Design
+experience_level: "Senior"
+target_companies:
+  - Tech Startups
+  - FAANG
+exclude_keywords:
+  - "Entry Level"
+  - "Intern"
